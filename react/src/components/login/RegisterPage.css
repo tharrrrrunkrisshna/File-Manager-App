@@ -1,0 +1,54 @@
+body {
+  /* margin: 0; */
+  /* padding: 0; */
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+ 
+.register-card {
+  background-color: #ffffff;
+  width: 340px;
+  padding: 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+ 
+.register-card h2 {
+  font-size: 24px;
+  color: #333333;
+  margin-bottom: 20px;
+}
+ 
+.register-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+ 
+.register-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4a90e2;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+ 
+.register-button:hover {
+  background-color: #357ab8;
+}
+
+ 
